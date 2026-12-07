@@ -8,6 +8,7 @@ import org.springframework.boot.webmvc.test.autoconfigure.AutoConfigureMockMvc;
 import org.springframework.http.MediaType;
 import org.springframework.test.web.servlet.MockMvc;
 import org.springframework.test.web.servlet.MvcResult;
+import tech.tokorayane.beneficiarymanagementservice.BeneficiaryManagementServiceApplication;
 import tech.tokorayane.beneficiarymanagementservice.common.dto.BeneficiaryRequest;
 import tech.tokorayane.beneficiarymanagementservice.common.enums.PersonType;
 
@@ -22,7 +23,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
 @AutoConfigureMockMvc
-@SpringBootTest
+@SpringBootTest(classes = BeneficiaryManagementServiceApplication.class)
 class BeneficiaryManagementServiceApplicationTests {
     @Autowired
     private MockMvc mockMvc;
