@@ -1,13 +1,13 @@
-package tech.tokorayane.beneficiarymanagementservice;
+package tech.tokorayane.beneficiary;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class BeneficiaryManagementServiceApplication {
+public class BeneficiaryServiceApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(BeneficiaryManagementServiceApplication.class, args);
+        SpringApplication.run(BeneficiaryServiceApplication.class, args);
     }
 
 }

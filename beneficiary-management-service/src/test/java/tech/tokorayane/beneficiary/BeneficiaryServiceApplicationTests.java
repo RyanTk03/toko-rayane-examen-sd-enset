@@ -1,10 +1,10 @@
-package tech.tokorayane.beneficiarymanagementservice;
+package tech.tokorayane.beneficiary;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class BeneficiaryManagementServiceApplicationTests {
+class BeneficiaryServiceApplicationTests {
 
     @Test
     void contextLoads() {
